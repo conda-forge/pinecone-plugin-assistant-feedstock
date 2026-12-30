@@ -33,7 +33,8 @@ tests:
     requirements:
       run:
         - python ${{ python_min }}.*
-        - pinecone
+        # pinecone >=9 has the assistant built in and no longer supports plugins
+        - pinecone >=8.0.0,<9.0.0
   - script:
       - python -m pip check
     requirements:
